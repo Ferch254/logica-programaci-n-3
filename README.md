@@ -2,6 +2,11 @@
 
 Programa que solicita un número al usuario y calcula su factorial, validando que la entrada sea un número válido.
 
+Pero ¿Qué es un factorial? 
+El factorial de un entero positivo n, el factorial de n o n factorial se define en principio como el producto de todos los números enteros positivos desde 1 (es decir, los números naturales) hasta n. Por ejemplo:
+
+5!=1×2×3×4×5=120.
+ 
 ---
 
 ## 📋 Descripción
